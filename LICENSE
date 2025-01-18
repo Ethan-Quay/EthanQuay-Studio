@@ -1,0 +1,166 @@
+EthanQuay Source-Available Non-Commercial License 1.0
+License identifier: LicenseRef-EthanQuay-SANCL-1.0
+
+Copyright (c) 2026 Ethan Quay / 阙华庭（Quehuating）
+Licensed Work: EthanQuay Studio
+Repository: https://github.com/Ethan-Quay/EthanQuay-Studio
+
+IMPORTANT
+
+This is a custom source-available license. It is not an OSI-approved open-source
+license. Reading or downloading the source does not grant commercial rights.
+The personal and non-commercial limits in this License are material conditions
+of every permission granted below.
+
+1. Definitions
+
+1.1 “Licensed Work” means the source code, documentation, examples, tests,
+configuration, and other material distributed with this License as EthanQuay
+Studio, including modified versions of those materials.
+
+1.2 “Licensor” means Ethan Quay / 阙华庭（Quehuating）.
+
+1.3 “Natural Person” means a human individual acting in that individual’s own
+private capacity. A person acting for, on behalf of, or for the benefit of an
+employer, client, customer, company, partnership, association, institution,
+government body, or other organization is not acting in a private capacity for
+this License.
+
+1.4 “Commercial Entity” means any company, corporation, partnership, sole
+proprietorship, limited-liability entity, association, institution, government
+body, nonprofit organization, or other legal or organized entity, together with
+any person acting for or on behalf of that entity.
+
+1.5 “Commercial Purpose” means any purpose that directly or indirectly supports
+revenue, paid work, cost reduction, business operations, product planning,
+product development, product comparison, procurement, competitive advantage,
+customer delivery, or any other benefit for a Commercial Entity. A use does not
+become non-commercial merely because the software is free, the evaluation is
+internal, no product is shipped, or no payment is made to the Licensor.
+
+1.6 “Modified Work” means any work that contains, is derived from, or is based
+on any part of the Licensed Work.
+
+2. Limited permission
+
+Subject to every condition in this License, the Licensor grants each Natural
+Person a limited, worldwide, royalty-free, non-exclusive, non-transferable
+permission to do the following solely for Permitted Personal Use:
+
+(a) read, inspect, copy, and run the Licensed Work;
+(b) modify the Licensed Work and create Modified Works; and
+(c) share the original or Modified Work with another Natural Person, provided
+    that the complete copyright notice and this License are included and the
+    recipient receives no broader permission.
+
+This permission is granted only for the duration of compliance with this
+License. It does not grant permission to use the Licensed Work for a
+Commercial Purpose or Organizational Use.
+
+3. Permitted Personal Use
+
+“Permitted Personal Use” means private learning, personal experimentation,
+personal accessibility work, independent study, hobby development, or
+independent research conducted by a Natural Person for that person’s own
+non-commercial benefit. The activity must not be commissioned, sponsored,
+funded, directed, reviewed, delivered, or otherwise used for the benefit of a
+Commercial Entity.
+
+4. Prohibited uses
+
+Without a separate written commercial license signed by the Licensor, you must
+not use, copy, modify, run, test, evaluate, benchmark, integrate, deploy,
+redistribute, provide access to, or create a derivative of the Licensed Work
+for any of the following purposes or circumstances:
+
+(a) company, employer, client, customer, contractor, consultant, or
+    subcontractor work;
+(b) internal research and development, engineering, product planning, or
+    technical investigation for a Commercial Entity;
+(c) commercial evaluation, due diligence, procurement review, vendor
+    comparison, proof of concept, pilot, benchmark, demonstration, or
+    acceptance test for a Commercial Entity;
+(d) integration into a product, service, workflow, toolchain, deliverable,
+    support process, or customer project;
+(e) production, staging, operational, hosted, cloud, managed, or internal
+    business deployment;
+(f) sale, lease, sublicense, paid distribution, paid hosting, paid support,
+    consulting, training, managed service, or monetized access;
+(g) use that reduces a Commercial Entity’s costs or improves its competitive
+    position, even when the software is not sold and no revenue is received
+    directly from the Licensed Work; or
+(h) use by a Commercial Entity, government body, nonprofit organization,
+    educational institution, or other organized entity, unless the Licensor has
+    signed a separate written license for that use.
+
+The prohibitions above apply to non-production use as well as production use.
+They apply to free trials, internal experiments, private forks, temporary
+branches, benchmark suites, and evaluation environments.
+
+5. Redistribution conditions
+
+You may redistribute the Licensed Work only to Natural Persons for Permitted
+Personal Use. Every redistribution must:
+
+(a) include this License in an accessible file;
+(b) retain the copyright notice and the name Ethan Quay / 阙华庭（Quehuating）;
+(c) state that the software is source-available and non-commercial;
+(d) preserve this License without adding broader rights; and
+(e) avoid suggesting that the Licensor endorses the recipient, product, or use.
+
+You must not distribute the Licensed Work to a Commercial Entity or on behalf
+of a Commercial Entity under this License. Public hosting is not a commercial
+license and does not authorize commercial users.
+
+6. Separate commercial license
+
+The Licensor may grant commercial or organizational rights only through a
+separate written license that identifies the authorized party, Licensed Work,
+permitted purpose, territory if relevant, duration, and any fees or conditions.
+A public repository, a download, a fork, an issue comment, or an informal
+message does not grant a commercial license.
+
+7. Attribution, trademarks, and patents
+
+This License does not grant any trademark, trade-name, logo, domain-name, or
+other branding rights. It does not grant a patent license. You must not remove
+or alter the copyright, attribution, license, or provenance notices in the
+Licensed Work.
+
+8. No warranty
+
+THE LICENSED WORK IS PROVIDED “AS IS”, WITHOUT WARRANTIES OR CONDITIONS OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT, ACCURACY, SECURITY, OR
+AVAILABILITY, TO THE MAXIMUM EXTENT PERMITTED BY LAW.
+
+9. Limitation of liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE LICENSOR WILL NOT BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY, OR OTHER
+LOSS ARISING FROM THIS LICENSE OR THE LICENSED WORK, INCLUDING LOSS OF DATA,
+REVENUE, PROFITS, BUSINESS OPPORTUNITY, OR BUSINESS INTERRUPTION.
+
+10. Termination
+
+Your permissions under this License terminate automatically when you breach
+any condition. After termination, you must stop using the Licensed Work and
+remove copies and Modified Works under your control, except where retention is
+required by law. Termination does not limit any other remedy available to the
+Licensor. A later cure is effective only if the Licensor confirms it in writing.
+
+11. No automatic conversion
+
+This License does not automatically convert to an open-source license or grant
+commercial rights on a future date. Any change of license must be published by
+the Licensor in a signed or otherwise verifiable written notice.
+
+12. Entire license and severability
+
+This License states the complete permission granted for the Licensed Work under
+this source-available release. If a provision is held unenforceable, it must be
+limited to the minimum extent necessary, and the remaining provisions remain
+in effect. No waiver is valid unless written by the Licensor.
+
+For commercial licensing requests, contact the Licensor through the official
+repository or a separately verified written channel.

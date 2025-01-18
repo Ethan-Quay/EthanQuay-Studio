@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.log
+*.db
+*.dbc
+*.a2l
+*.jsonl
+.public-studio/
+.local-state/
+.env
+.env.*
+.DS_Store
