@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.log
+*.db
+*.dbc
+*.a2l
+*.jsonl
+.public-studio/
