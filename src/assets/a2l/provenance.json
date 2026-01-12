@@ -1,0 +1,9 @@
+{
+  "generator_source": "external-generator.py",
+  "generator_source_sha256": "",
+  "protocol_source": "external-input.a2l",
+  "protocol_source_sha256": "",
+  "template_sha256": "",
+  "extraction": "Public template. Real ELF, protocol and generator inputs are supplied by the user in a licensed engineering environment.",
+  "platform": "generic little-endian embedded target"
+}
