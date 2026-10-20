@@ -1,0 +1,5 @@
+cantools==44.2.0
+openpyxl==3.1.5
+
+# Build-only DWARF catalogue; portable releases bundle this dependency.
+pyelftools==0.32
