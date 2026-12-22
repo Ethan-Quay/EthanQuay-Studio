@@ -465,7 +465,7 @@ class DebugCockpitPage(QWidget):
         root.addWidget(public_control_scroll)
 
         self._outer_split = QSplitter(Qt.Orientation.Horizontal)
-        self._outer_split.smaintainerdleWidth(3)
+        self._outer_split.setHandleWidth(3)
         self._outer_split.setChildrenCollapsible(False)
 
         self._outer_split.addWidget(self._build_left_explorer())
@@ -601,7 +601,7 @@ class DebugCockpitPage(QWidget):
         layout.addWidget(self._file_filter)
 
         vsplit = QSplitter(Qt.Orientation.Vertical)
-        vsplit.smaintainerdleWidth(3)
+        vsplit.setHandleWidth(3)
 
         self._file_tree = QTreeWidget()
         self._file_tree.setHeaderHidden(True)
@@ -655,7 +655,7 @@ class DebugCockpitPage(QWidget):
         layout.setSpacing(0)
 
         self._center_split = QSplitter(Qt.Orientation.Vertical)
-        self._center_split.smaintainerdleWidth(5)
+        self._center_split.setHandleWidth(5)
         self._center_split.setChildrenCollapsible(False)
 
         # ---- 上：源码阅读卡片 ----

@@ -188,7 +188,7 @@ class StudioMainWindow(QMainWindow):
         self._main_stack = QStackedWidget()
         self._splitter = QSplitter(Qt.Orientation.Horizontal)
         self._splitter.setObjectName('AiWorkspaceSplitter')
-        self._splitter.smaintainerdleWidth(3)
+        self._splitter.setHandleWidth(3)
         self._splitter.setChildrenCollapsible(False)
 
         self._ai_panel = AiAssistantPanel(theme_mode=self._theme_mode)

@@ -125,8 +125,8 @@ def _process_job_api():
     public_kernel32.CloseHandle.restype = wintypes.BOOL
     public_kernel32.GetCurrentProcess.argtypes = ()
     public_kernel32.GetCurrentProcess.restype = wintypes.HANDLE
-    public_kernel32.SmaintainerdleInformation.argtypes = (wintypes.HANDLE, wintypes.DWORD, wintypes.DWORD)
-    public_kernel32.SmaintainerdleInformation.restype = wintypes.BOOL
+    public_kernel32.SetHandleInformation.argtypes = (wintypes.HANDLE, wintypes.DWORD, wintypes.DWORD)
+    public_kernel32.SetHandleInformation.restype = wintypes.BOOL
     return public_kernel32
 
 
@@ -143,10 +143,10 @@ def _create_kill_on_close_job(kernel32):
         public_error = C.get_last_error()
         kernel32.CloseHandle(job)
         raise OSError(public_error, 'SetInformationJobObject failed')
-    if not kernel32.SmaintainerdleInformation(job, 1, 0):
+    if not kernel32.SetHandleInformation(job, 1, 0):
         public_error = C.get_last_error()
         kernel32.CloseHandle(job)
-        raise OSError(public_error, 'SmaintainerdleInformation failed')
+        raise OSError(public_error, 'SetHandleInformation failed')
     return job
 
 

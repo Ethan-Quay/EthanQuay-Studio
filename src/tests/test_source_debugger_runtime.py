@@ -1520,12 +1520,12 @@ class ProcessTreeOwnershipTests(unittest.TestCase):
         self.assertEqual(process_tree._create_kill_on_close_job(kernel), 123)
         information = kernel.SetInformationJobObject.call_args.args[2]._obj
         self.assertEqual(information.BasicLimitInformation.LimitFlags, 0x2000)
-        kernel.SmaintainerdleInformation.assert_called_once_with(123, 1, 0)
+        kernel.SetHandleInformation.assert_called_once_with(123, 1, 0)
         kernel.CloseHandle.assert_not_called()
 
     def test_job_configuration_failure_closes_handle(self):
         """限制或句柄配置失败时关闭新Job且向上报告。"""
-        for method in ('SetInformationJobObject', 'SmaintainerdleInformation'):
+        for method in ('SetInformationJobObject', 'SetHandleInformation'):
             with self.subTest(method=method):
                 kernel = Mock()
                 kernel.CreateJobObjectW.return_value = 123
